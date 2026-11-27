@@ -1,0 +1,231 @@
+{
+  "note": "Eight conversations in one tidy format, for Step 1.",
+  "conversations": [
+    {
+      "id": "s_1",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Ben Murphy",
+        "phone": "+447407351123"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "sm_1_0",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": "2026-11-12T12:18:00.000Z"
+        },
+        {
+          "id": "sm_1_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-12T12:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s_2",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Chloe Usman",
+        "phone": "+447414702246"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "sm_2_0",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": "2026-11-12T11:06:00.000Z"
+        },
+        {
+          "id": "sm_2_1",
+          "from": "staff",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T11:18:00.000Z"
+        },
+        {
+          "id": "sm_2_2",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": "2026-11-12T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s_3",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Erin Santos",
+        "phone": "+447429404492"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "sm_3_0",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": "2026-11-12T09:54:00.000Z"
+        },
+        {
+          "id": "sm_3_1",
+          "from": "staff",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-12T10:06:00.000Z"
+        },
+        {
+          "id": "sm_3_2",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": "2026-11-12T10:18:00.000Z"
+        },
+        {
+          "id": "sm_3_3",
+          "from": "staff",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T10:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s_4",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Farah Bennett",
+        "phone": "+447436755615"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "sm_4_0",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": "2026-11-12T09:18:00.000Z"
+        },
+        {
+          "id": "sm_4_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-12T09:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s_5",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Imran Khan",
+        "phone": "+447458808984"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "sm_5_0",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": "2026-11-12T08:06:00.000Z"
+        },
+        {
+          "id": "sm_5_1",
+          "from": "staff",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-12T08:18:00.000Z"
+        },
+        {
+          "id": "sm_5_2",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": "2026-11-12T08:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s_6",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Jess Taylor",
+        "phone": "+447466160107"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "sm_6_0",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": "2026-11-12T06:54:00.000Z"
+        },
+        {
+          "id": "sm_6_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-12T07:06:00.000Z"
+        },
+        {
+          "id": "sm_6_2",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": "2026-11-12T07:18:00.000Z"
+        },
+        {
+          "id": "sm_6_3",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": "2026-11-12T07:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s_7",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Kwame Patel",
+        "phone": "+447473511230"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "sm_7_0",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": "2026-11-12T06:18:00.000Z"
+        },
+        {
+          "id": "sm_7_1",
+          "from": "staff",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T06:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "s_8",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Chloe Usman",
+        "phone": "+447502915722"
+      },
+      "resolved": true,
+      "messages": [
+        {
+          "id": "sm_8_0",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": "2026-11-12T05:06:00.000Z"
+        },
+        {
+          "id": "sm_8_1",
+          "from": "staff",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T05:18:00.000Z"
+        },
+        {
+          "id": "sm_8_2",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": "2026-11-12T05:30:00.000Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1425 @@
+{
+  "exportedAt": "2026-11-12T13:30:00.000Z",
+  "note": "Exported from the old inbox tool on 12 November 2026.",
+  "conversations": [
+    {
+      "id": "c_0",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Alice Okafor",
+        "phone": "07400000000"
+      },
+      "resolved": true,
+      "resolvedAt": "2026-11-11T11:25:00.000Z",
+      "messages": [
+        {
+          "id": "m_0_0",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": "2026-11-11T11:06:00.000Z"
+        },
+        {
+          "id": "m_0_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794395880
+        },
+        {
+          "id": "m_0_2",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": 1794396600000
+        }
+      ]
+    },
+    {
+      "id": "c_1",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Ben Murphy",
+        "phone": "+44 7407 351123"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_1_2",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": "2026-11-12T11:30:00.000Z"
+        },
+        {
+          "id": "m_1_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794482280000
+        },
+        {
+          "id": "m_1_0",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": 1794481560
+        }
+      ]
+    },
+    {
+      "id": "c_2",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Chloe Usman",
+        "phone": "07414-702-246"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_2_0",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": 1794477960000
+        },
+        {
+          "id": "m_2_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T10:18:00.000Z"
+        },
+        {
+          "id": "m_2_2",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": 1794479400
+        },
+        {
+          "id": "m_2_3",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794480120000
+        }
+      ]
+    },
+    {
+      "id": "c_3",
+      "channel": "web",
+      "customer": {
+        "name": "Dev Hughes",
+        "email": "dev.hughes3@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_3_0",
+          "from": "customer",
+          "text": null,
+          "attachment": "IMG_2041.jpg",
+          "at": "2026-11-11T01:42:00.000Z"
+        },
+        {
+          "id": "m_3_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794362040
+        },
+        {
+          "id": "m_3_2",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": 1794362760000
+        },
+        {
+          "id": "m_3_3",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-11T02:18:00.000Z"
+        },
+        {
+          "id": "m_3_4",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": 1794364200
+        }
+      ]
+    },
+    {
+      "id": "c_4",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Erin Santos",
+        "phone": "07429404492"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_4_0",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": 1794469320
+        },
+        {
+          "id": "m_4_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794470040000
+        },
+        {
+          "id": "m_4_2",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": "2026-11-12T08:06:00.000Z"
+        },
+        {
+          "id": "m_4_3",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794471480
+        },
+        {
+          "id": "m_4_4",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": 1794472200000
+        },
+        {
+          "id": "m_4_5",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-12T08:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_5",
+      "channel": "whatsapp",
+      "customer": {
+        "name": null,
+        "phone": "+44 7436 755615"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_5_0",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": 1794464280000
+        },
+        {
+          "id": "m_5_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-12T06:30:00.000Z"
+        },
+        {
+          "id": "m_5_2",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": 1794465720
+        },
+        {
+          "id": "m_5_3",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794466440000
+        },
+        {
+          "id": "m_5_4",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": "2026-11-12T07:06:00.000Z"
+        },
+        {
+          "id": "m_5_5",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794467880
+        },
+        {
+          "id": "m_5_6",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": 1794468600000
+        }
+      ]
+    },
+    {
+      "id": "c_6",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "George Novak",
+        "phone": "07444-106-738"
+      },
+      "resolved": true,
+      "resolvedAt": "2026-11-11T08:25:00.000Z",
+      "messages": [
+        {
+          "id": "m_6_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794385080
+        },
+        {
+          "id": "m_6_2",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": 1794385800000
+        },
+        {
+          "id": "m_6_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794385080
+        },
+        {
+          "id": "m_6_0",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": "2026-11-11T08:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_7",
+      "channel": "web",
+      "customer": {
+        "name": "Hana Wright",
+        "email": "hana.wright7@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_7_0",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": 1794459960
+        },
+        {
+          "id": "m_7_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794460680000
+        },
+        {
+          "id": "m_7_2",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": "2026-11-12T05:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_8",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Imran Khan",
+        "phone": "07458808984"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_8_0",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": 1794456360000
+        },
+        {
+          "id": "m_8_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-12T04:18:00.000Z"
+        },
+        {
+          "id": "m_8_2",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": 1794457800
+        },
+        {
+          "id": "m_8_3",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794458520000
+        }
+      ]
+    },
+    {
+      "id": "c_9",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Jess Taylor",
+        "phone": "+44 7466 160107"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_9_0",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": "2026-11-10T22:42:00.000Z"
+        },
+        {
+          "id": "m_9_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794351240
+        },
+        {
+          "id": "m_9_2",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": 1794351960000
+        },
+        {
+          "id": "m_9_3",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": "2026-11-10T23:18:00.000Z"
+        },
+        {
+          "id": "m_9_4",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": 1794353400
+        }
+      ]
+    },
+    {
+      "id": "c_10",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Kwame Patel",
+        "phone": "07473-511-230"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_10_0",
+          "from": "customer",
+          "text": null,
+          "attachment": "IMG_2041.jpg",
+          "at": 1794447720
+        },
+        {
+          "id": "m_10_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794448440000
+        },
+        {
+          "id": "m_10_2",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": "2026-11-12T02:06:00.000Z"
+        },
+        {
+          "id": "m_10_3",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794449880
+        },
+        {
+          "id": "m_10_4",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": 1794450600000
+        },
+        {
+          "id": "m_10_5",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T02:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_11",
+      "channel": "web",
+      "customer": {
+        "name": "Lena Reid",
+        "email": "lena.reid11@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_11_6",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": 1794447000000
+        },
+        {
+          "id": "m_11_5",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794446280
+        },
+        {
+          "id": "m_11_4",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": "2026-11-12T01:06:00.000Z"
+        },
+        {
+          "id": "m_11_3",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794444840000
+        },
+        {
+          "id": "m_11_2",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": 1794444120
+        },
+        {
+          "id": "m_11_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": "2026-11-12T00:30:00.000Z"
+        },
+        {
+          "id": "m_11_0",
+          "from": "customer",
+          "text": "Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried. Good afternoon. I ordered two scarves and a bag last week for my sister’s wedding and I am worried.",
+          "at": 1794442680000
+        }
+      ]
+    },
+    {
+      "id": "c_12",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Alice Okafor",
+        "phone": "07488213476"
+      },
+      "resolved": true,
+      "resolvedAt": "2026-11-11T05:25:00.000Z",
+      "messages": [
+        {
+          "id": "m_12_0",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": "2026-11-11T05:06:00.000Z"
+        },
+        {
+          "id": "m_12_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794374280
+        },
+        {
+          "id": "m_12_2",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": 1794375000000
+        }
+      ]
+    },
+    {
+      "id": "c_13",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Ben Murphy",
+        "phone": "+44 7495 564599"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_13_0",
+          "from": "customer",
+          "text": "<b>URGENT</b> where is my parcel <img src=x onerror=\"alert(1)\">",
+          "at": 1794438360
+        },
+        {
+          "id": "m_13_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794439080000
+        },
+        {
+          "id": "m_13_2",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": "2026-11-11T23:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_14",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Chloe Usman",
+        "phone": "07502-915-722"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_14_0",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": 1794434760000
+        },
+        {
+          "id": "m_14_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-11T22:18:00.000Z"
+        },
+        {
+          "id": "m_14_2",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": 1794436200
+        },
+        {
+          "id": "m_14_3",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794436920000
+        }
+      ]
+    },
+    {
+      "id": "c_15",
+      "channel": "web",
+      "customer": {
+        "name": "Dev Hughes",
+        "email": "dev.hughes15@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_15_0",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": "2026-11-11T10:42:00.000Z"
+        },
+        {
+          "id": "m_15_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794394440
+        },
+        {
+          "id": "m_15_2",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": 1794395160000
+        },
+        {
+          "id": "m_15_3",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-11T11:18:00.000Z"
+        },
+        {
+          "id": "m_15_4",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": 1794396600
+        }
+      ]
+    },
+    {
+      "id": "c_16",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Erin Santos",
+        "phone": "07517617968"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_16_5",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-11T20:42:00.000Z"
+        },
+        {
+          "id": "m_16_4",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": 1794429000000
+        },
+        {
+          "id": "m_16_3",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794428280
+        },
+        {
+          "id": "m_16_2",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": "2026-11-11T20:06:00.000Z"
+        },
+        {
+          "id": "m_16_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794426840000
+        },
+        {
+          "id": "m_16_0",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": 1794426120
+        }
+      ]
+    },
+    {
+      "id": "c_17",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Farah Bennett",
+        "phone": "+44 7524 969091"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_17_0",
+          "from": "customer",
+          "text": null,
+          "attachment": "IMG_2041.jpg",
+          "at": 1794421080000
+        },
+        {
+          "id": "m_17_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-11T18:30:00.000Z"
+        },
+        {
+          "id": "m_17_2",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": 1794422520
+        },
+        {
+          "id": "m_17_3",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794423240000
+        },
+        {
+          "id": "m_17_4",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": "2026-11-11T19:06:00.000Z"
+        },
+        {
+          "id": "m_17_5",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794424680
+        },
+        {
+          "id": "m_17_6",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": 1794425400000
+        }
+      ]
+    },
+    {
+      "id": "c_18",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "George Novak",
+        "phone": "07532-320-214"
+      },
+      "resolved": true,
+      "resolvedAt": "2026-11-11T02:25:00.000Z",
+      "messages": [
+        {
+          "id": "m_18_0",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": "2026-11-11T02:06:00.000Z"
+        },
+        {
+          "id": "m_18_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794363480
+        },
+        {
+          "id": "m_18_2",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": 1794364200000
+        }
+      ]
+    },
+    {
+      "id": "c_19",
+      "channel": "web",
+      "customer": {
+        "name": "Hana Wright",
+        "email": "hana.wright19@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_19_0",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": 1794485160
+        },
+        {
+          "id": "m_19_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794485880000
+        },
+        {
+          "id": "m_19_2",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": "2026-11-12T12:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_20",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "alice okafor",
+        "phone": "+44 7400 000000"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_20_0",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": 1794481560000
+        },
+        {
+          "id": "m_20_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-12T11:18:00.000Z"
+        },
+        {
+          "id": "m_20_2",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": 1794483000
+        },
+        {
+          "id": "m_20_3",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794483720000
+        }
+      ]
+    },
+    {
+      "id": "c_21",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "ben murphy",
+        "phone": "07407-351-123"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_21_4",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": 1794385800
+        },
+        {
+          "id": "m_21_3",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": "2026-11-11T08:18:00.000Z"
+        },
+        {
+          "id": "m_21_2",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": 1794384360000
+        },
+        {
+          "id": "m_21_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794383640
+        },
+        {
+          "id": "m_21_0",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": "2026-11-11T07:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_22",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "chloe usman",
+        "phone": "00447414702246"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_22_0",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": 1794472920
+        },
+        {
+          "id": "m_22_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794473640000
+        },
+        {
+          "id": "m_22_2",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": "2026-11-12T09:06:00.000Z"
+        },
+        {
+          "id": "m_22_3",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794475080
+        },
+        {
+          "id": "m_22_4",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": 1794475800000
+        },
+        {
+          "id": "m_22_5",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T09:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_23",
+      "channel": "web",
+      "customer": {
+        "name": "dev hughes",
+        "email": "dev.hughes3@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_23_0",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": 1794467880000
+        },
+        {
+          "id": "m_23_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": "2026-11-12T07:30:00.000Z"
+        },
+        {
+          "id": "m_23_2",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": 1794469320
+        },
+        {
+          "id": "m_23_3",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794470040000
+        },
+        {
+          "id": "m_23_4",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": "2026-11-12T08:06:00.000Z"
+        },
+        {
+          "id": "m_23_5",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794471480
+        },
+        {
+          "id": "m_23_6",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": 1794472200000
+        }
+      ]
+    },
+    {
+      "id": "c_24",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "erin santos",
+        "phone": "+44 7429 404492"
+      },
+      "resolved": true,
+      "resolvedAt": "2026-11-10T23:25:00.000Z",
+      "messages": [
+        {
+          "id": "m_24_0",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": "2026-11-10T23:06:00.000Z"
+        },
+        {
+          "id": "m_24_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794352680
+        },
+        {
+          "id": "m_24_2",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": 1794353400000
+        }
+      ]
+    },
+    {
+      "id": "c_25",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Ben Murphy",
+        "phone": "+44 7583 778075"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_25_0",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": 1794463560
+        },
+        {
+          "id": "m_25_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794464280000
+        },
+        {
+          "id": "m_25_2",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": "2026-11-12T06:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_26",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Chloe Usman",
+        "phone": "07591-129-198"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_26_3",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794462120000
+        },
+        {
+          "id": "m_26_2",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": 1794461400
+        },
+        {
+          "id": "m_26_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-12T05:18:00.000Z"
+        },
+        {
+          "id": "m_26_0",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": 1794459960000
+        }
+      ]
+    },
+    {
+      "id": "c_27",
+      "channel": "web",
+      "customer": {
+        "name": "Dev Hughes",
+        "email": "dev.hughes27@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_27_0",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": "2026-11-11T04:42:00.000Z"
+        },
+        {
+          "id": "m_27_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794372840
+        },
+        {
+          "id": "m_27_2",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": 1794373560000
+        },
+        {
+          "id": "m_27_3",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-11T05:18:00.000Z"
+        },
+        {
+          "id": "m_27_4",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": 1794375000
+        }
+      ]
+    },
+    {
+      "id": "c_28",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Erin Santos",
+        "phone": "07605831444"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_28_0",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": 1794451320
+        },
+        {
+          "id": "m_28_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794452040000
+        },
+        {
+          "id": "m_28_2",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": "2026-11-12T03:06:00.000Z"
+        },
+        {
+          "id": "m_28_3",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794453480
+        },
+        {
+          "id": "m_28_4",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": 1794454200000
+        },
+        {
+          "id": "m_28_5",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-12T03:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_29",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Farah Bennett",
+        "phone": "+44 7613 182567"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_29_0",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": 1794446280000
+        },
+        {
+          "id": "m_29_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": "2026-11-12T01:30:00.000Z"
+        },
+        {
+          "id": "m_29_2",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": 1794447720
+        },
+        {
+          "id": "m_29_3",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794448440000
+        },
+        {
+          "id": "m_29_4",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": "2026-11-12T02:06:00.000Z"
+        },
+        {
+          "id": "m_29_5",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794449880
+        },
+        {
+          "id": "m_29_6",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": 1794450600000
+        }
+      ]
+    },
+    {
+      "id": "c_30",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "George Novak",
+        "phone": "07620-533-690"
+      },
+      "resolved": true,
+      "resolvedAt": "2026-11-11T11:25:00.000Z",
+      "messages": [
+        {
+          "id": "m_30_0",
+          "from": "customer",
+          "text": "Hello, do you still have the sourdough?",
+          "at": "2026-11-11T11:06:00.000Z"
+        },
+        {
+          "id": "m_30_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794395880
+        },
+        {
+          "id": "m_30_2",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": 1794396600000
+        }
+      ]
+    },
+    {
+      "id": "c_31",
+      "channel": "web",
+      "customer": {
+        "name": "Hana Wright",
+        "email": "hana.wright31@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_31_2",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": "2026-11-12T00:30:00.000Z"
+        },
+        {
+          "id": "m_31_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794442680000
+        },
+        {
+          "id": "m_31_0",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": 1794441960
+        }
+      ]
+    },
+    {
+      "id": "c_32",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Imran Khan",
+        "phone": "07635235936"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_32_0",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": 1794438360000
+        },
+        {
+          "id": "m_32_1",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": "2026-11-11T23:18:00.000Z"
+        },
+        {
+          "id": "m_32_2",
+          "from": "customer",
+          "text": "Please can I get a refund?",
+          "at": 1794439800
+        },
+        {
+          "id": "m_32_3",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794440520000
+        }
+      ]
+    },
+    {
+      "id": "c_33",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Jess Taylor",
+        "phone": "+44 7642 587059"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_33_0",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": "2026-11-11T01:42:00.000Z"
+        },
+        {
+          "id": "m_33_1",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794362040
+        },
+        {
+          "id": "m_33_2",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": 1794362760000
+        },
+        {
+          "id": "m_33_3",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": "2026-11-11T02:18:00.000Z"
+        },
+        {
+          "id": "m_33_4",
+          "from": "customer",
+          "text": "Can I change my address to Dalston?",
+          "at": 1794364200
+        }
+      ]
+    },
+    {
+      "id": "c_34",
+      "channel": "whatsapp",
+      "customer": {
+        "name": "Kwame Patel",
+        "phone": "07649-938-182"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_34_0",
+          "from": "customer",
+          "text": "My order has not arrived yet.",
+          "at": 1794429720
+        },
+        {
+          "id": "m_34_1",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": 1794430440000
+        },
+        {
+          "id": "m_34_2",
+          "from": "customer",
+          "text": "The scarf is a different colour from the picture.",
+          "at": "2026-11-11T21:06:00.000Z"
+        },
+        {
+          "id": "m_34_3",
+          "from": "shop",
+          "text": "Yes, we have it. £4.50 a loaf.",
+          "at": 1794431880
+        },
+        {
+          "id": "m_34_4",
+          "from": "customer",
+          "text": "I paid by card but it still says pending.",
+          "at": 1794432600000
+        },
+        {
+          "id": "m_34_5",
+          "from": "shop",
+          "text": "Thank you for your patience.",
+          "at": "2026-11-11T21:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c_35",
+      "channel": "web",
+      "customer": {
+        "name": "Lena Reid",
+        "email": "lena.reid35@mail.example"
+      },
+      "resolved": false,
+      "messages": [
+        {
+          "id": "m_35_0",
+          "from": "customer",
+          "text": "Do you deliver to Brighton?",
+          "at": 1794424680000
+        },
+        {
+          "id": "m_35_1",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": "2026-11-11T19:30:00.000Z"
+        },
+        {
+          "id": "m_35_2",
+          "from": "customer",
+          "text": "Thank you, it came today!",
+          "at": 1794426120
+        },
+        {
+          "id": "m_35_3",
+          "from": "staff",
+          "text": "Your order is with our courier today.",
+          "at": 1794426840000
+        },
+        {
+          "id": "m_35_4",
+          "from": "customer",
+          "text": "How long for delivery to Leeds?",
+          "at": "2026-11-11T20:06:00.000Z"
+        },
+        {
+          "id": "m_35_5",
+          "from": "staff",
+          "text": "Hello! Let me check that for you.",
+          "at": 1794428280
+        },
+        {
+          "id": "m_35_6",
+          "from": "customer",
+          "text": "Morning! How much is the peony bouquet please?",
+          "at": 1794429000000
+        }
+      ]
+    }
+  ]
+}
