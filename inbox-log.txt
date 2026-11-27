@@ -1,0 +1,36 @@
+Inbox server log, excerpt, Thursday 12 November 2026
+Names, phone numbers and message texts are removed. Times are the server's clock (UTC).
+Version deployed Wednesday 11 November 2026 (build 9). Conversations are shown by their id.
+
+13:41:02 poller GET /v1/inbound?after=in_1004 -> 200 (6 messages, next in_1006)
+13:41:02 poller inserted 6 messages
+13:41:07 poller GET /v1/inbound?after=in_1006 -> 200 (3 messages, next in_1006)
+13:41:07 poller inserted 3 messages
+13:41:12 poller GET /v1/inbound?after=in_1006 -> 200 (3 messages, next in_1006)
+13:41:12 poller inserted 3 messages
+13:41:30 conversation 2: message in_1005 appears 3 times
+13:47:20 POST /api/conversations/8/reply user=3
+13:47:20 Sendlark POST /v1/messages (to customer of conversation 8)
+13:47:28 POST /api/conversations/8/reply user=3 (second press)
+13:47:28 Sendlark POST /v1/messages (to customer of conversation 8)
+13:47:35 Sendlark answered 202 msg_5004 (took 15.0s)
+13:47:35 Sendlark answered 202 msg_5005 (took 7.1s)
+13:47:35 saved 2 replies for conversation 8, delivered=true
+13:52:14 POST /api/conversations/12/reply user=2
+13:52:14 Sendlark POST /v1/messages -> 422 {"code":"window_closed"}
+13:52:14 saved reply for conversation 12, delivered=true, provider_id=undefined
+13:52:14 POST /api/conversations/12/reply -> 200
+13:55:40 POST /api/conversations/14/reply user=1
+13:55:40 Sendlark POST /v1/messages -> 202 msg_5006
+13:55:40 saved reply for conversation 14, delivered=true, provider_id=msg_5006
+13:57:10 checked by hand: GET /v1/messages/msg_5006 -> {"status":"failed","error":"not_on_whatsapp"}
+13:58:03 Sendlark POST /v1/messages -> 202 msg_5008
+13:58:03 error: syntax error at or near "t" (position 142)
+13:58:03 POST /api/conversations/21/reply -> 500
+14:02:11 POST /api/conversations/2/reply user=1 -> 200
+14:02:13 POST /api/conversations/2/reply user=4 -> 200
+14:05:30 GET /api/conversations/5/resolve (prefetch) -> 307
+14:05:30 conversation 5 resolved by anonymous
+14:09:00 server restarted (deploy)
+14:09:05 poller GET /v1/inbound?after= -> 200 (10 messages, next in_1011)
+14:09:05 poller inserted 10 messages

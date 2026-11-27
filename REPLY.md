@@ -1,0 +1,3 @@
+Hi Hannah,
+
+Please don’t ask Fern & Thistle to use this inbox for the 3pm shift yet. I can’t say it prevents two staff members from sending separate replies, and “sent” must not be treated as “delivered”: Sendlark’s 202 only means accepted for processing. We need to verify delivery status. The duplicate inbound records can be deduplicated by provider message ID; replies need a shared in-flight safeguard as well as retry keys. The old-thread reply was outside WhatsApp’s 24-hour window, and the apostrophe error happened after provider acceptance, so we must reconcile that message before retrying. I’ll test those cases against the busy provider, confirm every waiting reply’s status, and give you a go/no-go update before staff answer customers.
