@@ -12,7 +12,7 @@ On a clean isolated PostgreSQL database, migration passed; sample import inserte
 
 Different staff can still send separate, similar replies sequentially. The app blocks a different key while an earlier send is unconfirmed, but has no sign-in, staff identity, assignment, or coordination. Same-key idempotency prevents retry duplicates; it does not guarantee that independent human actions will never look alike. This demo is not safe for live customer data or a live shop shift.
 
-Inbound cursor rollback on database failure and post-provider database failure ordering lack fault-injection tests. The PostgreSQL route tests require `REPLY_TEST_DATABASE_URL` pointing to a disposable database and a role with create/drop schema permission; without it those four tests skip. The official challenge scoring page was not included, so the score estimate in `FINAL-AUDIT.md` is provisional. Browser workflows are documented in earlier phase notes; this final audit did not rerun a browser.
+Inbound cursor rollback on database failure and post-provider database failure ordering lack fault-injection tests. The PostgreSQL route tests require `REPLY_TEST_DATABASE_URL` to point to a test database and a role with create/drop schema permission; without it those four tests do not run. The official challenge scoring page was not included, so the score estimate in `FINAL-AUDIT.md` is provisional. Browser workflows are documented in earlier phase notes; this final audit did not rerun a browser.
 
 Other omissions include authentication/authorization, shop isolation, web-chat replies, attachment retrieval, durable outbox/workers, multi-instance polling coordination, and production monitoring.
 

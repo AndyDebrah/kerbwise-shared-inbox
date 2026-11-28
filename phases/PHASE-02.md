@@ -15,12 +15,12 @@
 ## Requirement alignment
 
 - **Step 1, must-haves 3–5:** reply route sends through Sendlark, persists staff messages, shows delivery states, and supports resolve/reopen.
-- **Step 2, reliability:** inbound message ID uniqueness and a durable cursor address repeat batches; the reply client reference makes same-key retries provider-idempotent.
+- **Step 2, reliability:** inbound message ID uniqueness and a durable cursor address repeat batches; the reply client reference makes same-key retries provider-idempotent within the provider’s 24-hour retention window.
 - **Step 2, judgment:** a 202 is not represented as delivery confirmation; old WhatsApp and web chats are blocked with an explanation.
 
 ## Evidence and remaining checks
 
-- `npm test` with `REPLY_TEST_DATABASE_URL` pointed at a disposable PostgreSQL database: 25 tests passed across six suites. Four route integration tests created and dropped a unique schema; six Express route tests used a stateful SQL test database.
+- `npm test` with `REPLY_TEST_DATABASE_URL` pointed at a PostgreSQL test database: 25 tests passed across six suites. Four route integration tests created and dropped a unique schema; six Express route tests used a stateful SQL test database.
 - `tsc --noEmit`: passed.
 - Started the calm mock with `node sendlark-server.js`; two POSTs with the same `clientRef` returned the same provider ID. The mock ID generator now produces unique numeric IDs across provider restarts, so PostgreSQL provider-ID uniqueness remains enforced.
 - Verified a reply end to end through the API: Sendlark accepted it as `queued`, the delivery poller observed `sent` and then `delivered`, and the thread displayed the confirmed status.
@@ -29,4 +29,4 @@
 - Final audit exercised the application against the busy provider: a repeated inbound batch after provider restart produced no duplicate source IDs; a configured 503 was persisted as failed and a same-key retry succeeded with one stored row; a slow recipient took 15.2 seconds and was accepted as queued; status polling advanced a reply to `read`. This was a manual integration run, not an automated regression test.
 - The timeout abort behavior and in-flight key policy have regression tests. A request that exceeds 20 seconds is aborted and marked unknown; retrying the same key is the recovery path. Route tests cover success, provider rejection, completed same-key retry, a different key during an active send, timeout state, and ambiguous acceptance recovery. PostgreSQL assertions cover persisted success/reopen, provider failure, concurrent key rejection, and ambiguous same-key retry.
 - The PostgreSQL tests require `REPLY_TEST_DATABASE_URL`; without it, those four tests do not run, while all in-memory route tests still run. Inbound cursor fault injection, post-provider database failure ordering, and separate sequential replies by different staff remain open.
-- The app does not coordinate distinct simultaneous replies from separate staff identities. The fixed demo account and lack of authentication/assignment remain a known live-use limitation.
+- The in-flight guard rejects a different key while a reply is still `sending` or `unknown`. Without staff identities or assignment, separate replies can still be sent sequentially after the earlier send is accepted; this remains a live-use limitation.

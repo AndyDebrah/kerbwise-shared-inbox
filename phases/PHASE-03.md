@@ -1,6 +1,6 @@
 # Phase 3 — Shared inbox interface
 
-**Status: Complete.** The interface and local calm-provider browser workflow checks pass; busy-provider integration remains tracked in Phase 2.
+**Status: Complete.** The interface and local browser workflow checks pass. Selected busy-provider integration is recorded in Phase 2 and Phase 4; remaining inbound fault-injection work is tracked in Phase 2.
 
 ## Accomplished
 

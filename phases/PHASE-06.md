@@ -1,25 +1,16 @@
-# Phase 6 — Local setup and handoff
+# Phase 6 — Setup, verification, and handoff
 
-**Status:** Complete for the local challenge handoff. Production hardening remains intentionally out of scope.
+**Status: Complete for the assessment demo.** Production hardening remains out of scope.
 
-## Accomplished
+## Setup and verification
 
-- Confirmed Docker CLI is installed and the Docker engine responds (`29.9.3`).
-- Confirmed PostgreSQL 19 is installed as a running Windows service and accepts connections on `127.0.0.1:5432`.
-- Created the project `.env` from `.env.example`.
-- Initially used the Windows PostgreSQL service as a fallback, but Docker is the project’s configured database path. To avoid port conflict with that service on `5432`, Compose now maps the container’s port `5432` to host port `5433`.
-- After several incomplete image downloads (`unexpected EOF`), `postgres:16-alpine` pulled successfully and the Docker container started.
-- Pointed `.env` and `.env.example` to the Compose database on port `5433`.
-- Applied the migration successfully and imported the sample fixture: 8 conversations and 23 messages.
-- Reinstalled locked Node dependencies after stopping the API process that had a build tool file locked. The normal npm command shims are available again.
-- Started the Sendlark calm provider, API, and Vite web app. Verified Vite returned HTTP 200, `/api/health` returned `{ "ok": true }`, and the API returned the imported conversations. Opened the inbox at `http://localhost:5173`.
-- Ran `npm run build` successfully after reinstalling the locked dependencies.
-- Final audit verification ran `npm test` with `REPLY_TEST_DATABASE_URL` set (25 passing across six suites, including four PostgreSQL-backed reply route tests), `npx tsc --noEmit`, and `npm run build`; all exited 0. Clean-database migration, sample and repeatable legacy import, busy-provider inbound/reply/status checks, and resolve/reopen also passed. Inbound cursor fault injection and sequential cross-staff coordination remain open.
+- Documented the Node.js, Docker Compose, PostgreSQL, environment, migration, import, provider, API, and frontend setup in [README.md](../README.md).
+- Ran PostgreSQL through Docker Compose on host port 5433, then applied the migration and imported the sample fixture (8 source conversations, 23 messages).
+- Started the provider, API, and frontend; verified API health and loaded inbox data.
+- On a new isolated database, reran migration, sample import, export import, and repeated export. The repeat inserted no messages.
+- Ran `npm test` with `REPLY_TEST_DATABASE_URL` configured: 25 tests passed across six suites, including four PostgreSQL-backed route tests. `npm run build` and `npx tsc --noEmit` also passed.
+- Exercised selected workflows against the supplied real-mode provider mock, including inbound replay, reply retries, provider rejection, delayed status updates, and resolve/reopen. Detailed results are in [FINAL-AUDIT.md](../FINAL-AUDIT.md).
 
-## Requirement alignment
+## Handoff
 
-The clean migration/import path and local app startup are verified. The final audit also verified the export repeat and selected busy-provider API workflows.
-
-## Next action
-
-The project is ready for assessment submission with the documented limitations in FINAL-AUDIT.md. It remains a local demo, not production-ready; authentication, sequential staff coordination, durable outbox behavior, and operational controls are needed before live use.
+The project is ready for assessment submission with documented limitations. The PostgreSQL route tests require a database URL and schema create/drop permissions; README.md explains how to run them. Inbound cursor rollback on database failure and sequential replies by separate staff remain open. The app is not ready for live customer data or a production staff shift.

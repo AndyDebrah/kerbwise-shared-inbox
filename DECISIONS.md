@@ -14,14 +14,14 @@
 - Make each imported/provider message ID unique in PostgreSQL and advance the inbound cursor in the same transaction as inserts. If a cursor response repeats, already inserted provider IDs are ignored. This makes a retried batch safe and prevents repeated rows.
 - Skip the repeated `m_6_1` export row because it is an exact duplicate with the same source ID and content; retain the single distinct historical message. A same-ID/different-content anomaly should be flagged for review rather than silently overwritten.
 - Use parameterized SQL for all values. Preserve customer text exactly; apostrophes must never become SQL syntax.
-- Persist each reply with a client reference before calling Sendlark, pass that same reference to Sendlark, and retain it after an ambiguous network failure. This makes retries using that reference provider-idempotent.
+- Persist each reply with a client reference before calling Sendlark, pass that same reference to Sendlark, and retain it after an ambiguous network failure. Retrying with that reference is provider-idempotent within the provider’s documented 24-hour retention window.
 - Record the 202 as `queued`; poll Sendlark’s status endpoint and show delivered/read/failed only when the provider reports those states. A queued or sent status is not proof that a customer received the message.
 - Block WhatsApp free text outside the 24-hour window and block attempts to send web-chat replies through a WhatsApp-only provider. There are no templates or web-channel send API in the supplied sandbox.
 - Reopen a resolved conversation on a newly inserted customer message, and order conversations waiting on the shop first.
 
 ## What I left out
 
-- No staff accounts, authorization, shop-level access controls, or assignment/active-reply coordination. A fixed demo user meets the exercise’s allowance, but this means the app is not safe for real customer data and cannot guarantee that two different staff members do not write similar replies at once.
+- No staff accounts, authorization, shop-level access controls, or assignment. A database guard blocks a different reply key while an earlier send is still `sending` or `unknown`, but it cannot coordinate separate replies after a send is accepted. A fixed demo user meets the exercise’s allowance; the app is not safe for real customer data and cannot guarantee that two staff members will not send similar replies sequentially.
 - No template management, website-chat send path, attachments beyond a visible image placeholder, search, AI suggestions, sounds, read receipts beyond provider statuses, or delivery notifications.
 - No production-grade durable outbox/worker, webhook verification, retry backoff, metrics, retention policy, or audit log. The API process currently polls the provider; it is suitable for this exercise and one instance, not horizontal scaling.
 - No automatic rewriting of apparent mojibake in legacy message text. Changing customer history without a trustworthy source encoding could silently alter it.

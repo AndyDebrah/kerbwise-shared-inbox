@@ -4,7 +4,7 @@ Audit date: 2026-11-27. Repository: `AndyDebrah/kerbwise-shared-inbox`.
 
 ## A. Executive verdict
 
-**READY FOR SUBMISSION WITH DOCUMENTED LIMITATIONS.** The earlier submission blocker—missing automated message-send coverage—is addressed. Six Express route tests and four PostgreSQL-backed route tests cover success, provider rejection, same-key retry, concurrent different-key rejection, timeout, and ambiguous provider acceptance. The complete run passed 25 tests with a disposable PostgreSQL database configured. The app remains an assessment demo and is not safe as a live staff tool. Sequential similar replies from separate staff are not coordinated; same-key idempotency does not prevent two independent staff actions.
+**READY FOR SUBMISSION WITH DOCUMENTED LIMITATIONS.** The earlier submission blocker—missing automated message-send coverage—is addressed. Six Express route tests and four PostgreSQL-backed route tests cover success, provider rejection, same-key retry, concurrent different-key rejection, timeout, and ambiguous provider acceptance. The complete run passed 25 tests with `REPLY_TEST_DATABASE_URL` configured. The app remains an assessment demo and is not safe as a live staff tool. Sequential similar replies from separate staff are not coordinated; same-key idempotency does not prevent two independent staff actions.
 
 The original challenge scoring page was not present in the repository. `inbox-brief.md` provides the product brief, but not the official subcriteria, so the score below is provisional.
 
@@ -29,7 +29,7 @@ The original challenge scoring page was not present in the repository. `inbox-br
 
 | Command/workflow | Result | Evidence | Notes |
 |---|---|---|---|
-| `REPLY_TEST_DATABASE_URL=... npm test` | PASS, exit 0 | 25 tests, 6 suites, 0 failures, 0 skipped | Four tests create and drop a uniquely named schema in a disposable PostgreSQL database. Six Express route tests use a stateful SQL test database. |
+| `REPLY_TEST_DATABASE_URL=... npm test` | PASS, exit 0 | 25 tests, 6 suites, 0 failures, 0 skipped | Four tests create and drop a uniquely named schema in the configured PostgreSQL test database. Six Express route tests use a stateful SQL test database. |
 | `npm test` without `REPLY_TEST_DATABASE_URL` | PASS, exit 0 | 21 tests, 6 suites, 0 failures | PostgreSQL route tests do not run; the command does not report them as skipped. |
 | `npm run build` | PASS, exit 0 | TypeScript project build and Vite production bundle completed. | — |
 | `npx tsc --noEmit` | PASS, exit 0 | Standalone TypeScript check completed. | — |

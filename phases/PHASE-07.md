@@ -1,6 +1,6 @@
 # Phase 7 — Functional inbox interactions
 
-**Status:** Complete for the local demo UI and calm-provider workflow.
+**Status:** Complete for the local demo UI and selected provider workflows.
 
 ## Accomplished
 
@@ -30,4 +30,4 @@
 
 ## Remaining limitation
 
-Busy-provider behavior, including inbound repeats and failure/retry cases, still needs a dedicated integration run. The calm mock restart collision was fixed by using unique numeric provider IDs; the database uniqueness constraint remains active.
+Selected busy-provider behavior—including inbound replay, provider failure/retry, slow response, and status polling—was exercised in the final audit. Inbound cursor rollback on database failure and separate sequential replies from different staff remain unverified/unsupported. The database uniqueness constraint for provider/source IDs remains active.
