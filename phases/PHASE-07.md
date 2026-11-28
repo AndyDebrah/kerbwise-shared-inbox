@@ -17,14 +17,14 @@
 ## Verification
 
 - `npx tsc --noEmit`: passed.
-- `npm test`: 13 tests passed.
+- Final audit `npm test` with PostgreSQL enabled: 25 tests passed across six suites.
 - Live API returned the imported 31 conversations, including 15 waiting records.
 - Live frontend returned HTTP 200.
 - Earlier browser smoke checks passed customer selection and resolve; final verification used the imported dataset and refreshed counts below.
 - Final browser verification used the real-export dataset: All showed 31 conversations and Waiting showed 15; selection, refresh, independent list/thread layout, reply, delivery state, resolve, reopen, and web-chat blocking all worked.
 - Reply success was verified in the browser: the new message appeared immediately, then changed from accepted to provider-confirmed delivery while polling.
 - Resolve and Reopen were both exercised in the browser; the conversation status label and list tag changed correctly.
-- Unit evidence is 13 passing tests; API evidence includes queued → sent → delivered, same-key retry, rejection, rollback, and health checks; the production build exited 0.
+- Final audit automated evidence is 25 passing tests, including Express route and PostgreSQL persistence/concurrency tests; selected API evidence includes provider status transitions, same-key retry, rejection, rollback, and health checks; the production build exited 0.
 - The browser outage check stopped the API and showed the `Inbox connection issue` indicator, request error, and empty state; after restart the health check returned `{"ok":true}` and the inbox recovered. Refresh was exercised after recovery.
 - Independent scrolling is implemented in the conversation list and thread body with separate overflow containers; this is code-verified, while a pixel-level scroll measurement was not captured.
 

@@ -11,6 +11,10 @@ export function replyProblem(context: ReplyContext): string | null {
 
 export function providerReply(to: string, text: string, clientRef: string) { return { to, text, clientRef } }
 
+export function conflictsWithInFlightReply(existingClientRef: string | null, clientRef: string): boolean {
+  return existingClientRef !== null && existingClientRef !== clientRef
+}
+
 export function deliveryStatus(value: string): 'queued' | 'sent' | 'delivered' | 'read' | 'failed' | 'unknown' {
   return ['queued', 'sent', 'delivered', 'read', 'failed'].includes(value) ? value as ReturnType<typeof deliveryStatus> : 'unknown'
 }

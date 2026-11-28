@@ -19,10 +19,11 @@ Use this checklist to keep implementation aligned with `inbox-brief.md`, `inbox-
 - [x] Add reply and resolve/reopen endpoints using parameterized SQL.
 - [x] Add stable provider `clientRef`, visible delivery states, and 24-hour/web-channel guards.
 - [x] Add focused unit tests for the send payload/client reference, apostrophes, closed windows, channels, and distinct delivery states.
-- [ ] Add database/provider integration tests for retries, provider errors, and duplicate requests.
+- [x] Add PostgreSQL-backed reply route tests for provider rejection, idempotent retry after an ambiguous outcome, and concurrent different-key rejection.
+- [ ] Add database/provider fault-injection tests for inbound cursor rollback and provider/database failure ordering.
 - [x] Verify calm-provider repeated POSTs with the same `clientRef` return the same provider ID.
 - [x] Smoke-check `/dev/inbound` and `/v1/inbound` against the busy provider mode.
-- [ ] Exercise the application poller and status updates end to end against the busy `--real` provider.
+- [x] Exercise the application poller and status updates end to end against the busy `--real` provider; duplicate inbound replay, a 503 retry, same-key retry, and a slow response were observed in the final audit.
 - [ ] Reconcile concurrency/race conditions and error recovery.
 
 ## Phase 3 — Shared inbox interface

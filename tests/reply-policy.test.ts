@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test'
 import assert from 'node:assert/strict'
-import { deliveryStatus, providerReply, replyProblem } from '../server/reply-policy.ts'
+import { conflictsWithInFlightReply, deliveryStatus, providerReply, replyProblem } from '../server/reply-policy.ts'
 
 const now = Date.parse('2026-11-12T12:00:00Z')
 const context = { text: 'Thanks, we’ll check that.', clientRef: 'reply-123', channel: 'whatsapp', phone: '+447700900123', lastCustomerAt: new Date(now - 60_000), now }
@@ -22,5 +22,10 @@ describe('reply safety', () => {
     assert.equal(deliveryStatus('sent'), 'sent')
     assert.equal(deliveryStatus('delivered'), 'delivered')
     assert.equal(deliveryStatus('unexpected'), 'unknown')
+  })
+  it('allows retrying the active key but blocks a different concurrent reply key', () => {
+    assert.equal(conflictsWithInFlightReply('reply-123', 'reply-123'), false)
+    assert.equal(conflictsWithInFlightReply('reply-123', 'reply-456'), true)
+    assert.equal(conflictsWithInFlightReply(null, 'reply-456'), false)
   })
 })

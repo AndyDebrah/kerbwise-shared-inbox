@@ -24,10 +24,19 @@ To use the old inbox export and busy provider for Step 2, stop the calm provider
 
 ## Commands
 
-- `npm run test` — unit tests for reply safety and legacy identity/time normalization.
+- `npm test` - unit, Express route, and import tests; PostgreSQL-backed route tests run when `REPLY_TEST_DATABASE_URL` is set.
 - `npm run build` — TypeScript check and production web build.
 - `npm run migrate` — apply the schema migration.
 - `npm run import:sample` / `npm run import:export` — load the respective fixture.
+
+The PostgreSQL-backed reply route tests run when `REPLY_TEST_DATABASE_URL` is set to a disposable PostgreSQL database. They create a uniquely named schema, apply the migration there, verify saved message/conversation state, and drop the schema afterward. The database user needs permission to create and drop schemas. In PowerShell, for example:
+
+```powershell
+$env:REPLY_TEST_DATABASE_URL = 'postgres://postgres:postgres@localhost:5433/kerbwise'
+npm test
+```
+
+Without this variable, the PostgreSQL-specific tests do not run; the Express route tests with the stateful SQL test database still run.
 
 The API also applies the initial idempotent schema migration on startup. The explicit migration command is useful for setup and review.
 

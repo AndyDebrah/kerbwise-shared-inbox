@@ -14,12 +14,12 @@
 - Reinstalled locked Node dependencies after stopping the API process that had a build tool file locked. The normal npm command shims are available again.
 - Started the Sendlark calm provider, API, and Vite web app. Verified Vite returned HTTP 200, `/api/health` returned `{ "ok": true }`, and the API returned the imported conversations. Opened the inbox at `http://localhost:5173`.
 - Ran `npm run build` successfully after reinstalling the locked dependencies.
-- Final verification repeated `npm test` (13 passing), `npx tsc --noEmit`, `npm run build`, Docker health, migration, sample import, real-export import twice, API health, API reply/delivery checks, and browser workflow checks. The remaining open items are the busy-provider integration cases listed in Phase 2.
+- Final audit verification ran `npm test` with `REPLY_TEST_DATABASE_URL` set (25 passing across six suites, including four PostgreSQL-backed reply route tests), `npx tsc --noEmit`, and `npm run build`; all exited 0. Clean-database migration, sample and repeatable legacy import, busy-provider inbound/reply/status checks, and resolve/reopen also passed. Inbound cursor fault injection and sequential cross-staff coordination remain open.
 
 ## Requirement alignment
 
-This completes the local database, migration, sample import, and app startup requirements. The Docker database is available for further Step 2 real-export verification.
+The clean migration/import path and local app startup are verified. The final audit also verified the export repeat and selected busy-provider API workflows.
 
 ## Next action
 
-The local challenge handoff is complete. The app remains a local challenge demo, not production-ready; authentication, staff coordination, durable outbox behavior, and operational controls are still needed before live use.
+The project is ready for assessment submission with the documented limitations in FINAL-AUDIT.md. It remains a local demo, not production-ready; authentication, sequential staff coordination, durable outbox behavior, and operational controls are needed before live use.

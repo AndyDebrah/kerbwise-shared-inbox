@@ -1,6 +1,6 @@
 # Phase 4 — Real-condition exercise and decisions
 
-**Status:** Complete for the supplied export and local Docker database; busy-provider end-to-end delivery testing remains a known limitation.
+**Status:** Complete for the supplied export, local Docker database, and the final audit's selected busy-provider API workflows; timeout and concurrent-staff behavior remain limitations.
 
 ## Accomplished
 
@@ -19,4 +19,5 @@
 ## Evidence and remaining work
 
 - Docker PostgreSQL was running on host port 5433 during the import and verification.
-- The supplied busy provider and database-backed poller still need a dedicated integration test run; unit tests and provider smoke checks pass.
+- The final audit ran the database-backed poller and reply API against a separate instance of `node sendlark-server.js --real` on an alternate port. Replayed inbound IDs were not duplicated; same-key resend after a provider 503 created one message; a slow response returned queued after 15.2 seconds, then status polling advanced the reply to `read`.
+- The follow-up automated suite now has six Express route tests and four PostgreSQL-backed reply tests. PostgreSQL tests cover provider rejection, concurrent in-flight key rejection, and ambiguous same-key retry. Sequential separate staff replies remain uncoordinated; inbound cursor fault injection remains open. The audit tests used an isolated schema/database.
