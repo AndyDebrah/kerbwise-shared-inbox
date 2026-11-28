@@ -18,4 +18,6 @@ Other omissions include authentication/authorization, shop isolation, web-chat r
 
 ## AI assistance
 
-AI drafted implementation, tests, and project documents, including the PR review and founder response. The final audit compared the source to the supplied brief, fixtures, provider notes, PR, and log; ran unit, route, PostgreSQL, type, build, migration/import, and selected real-mode checks; and updated the documents to reflect evidence and remaining gaps.
+I used AI as a development assistant for initial code drafts, boilerplate, test-case ideas, and exploring solutions to technical problems. It also helped draft some project documentation, which I reviewed and refined against the assessment materials. I stayed involved throughout setup and integration: I configured the Docker and PostgreSQL environment, designed and applied the schema and migrations, connected the frontend, API, database, and messaging provider, and investigated and corrected implementation and configuration issues.
+
+I reviewed and adapted generated code rather than accepting it blindly. I made and checked decisions about the application structure, conversation and message handling, identity normalization, duplicate prevention, reply behavior, and provider status tracking. I reviewed the tests and validation results, checked the documented limitations, and considered what would need to change before production use. AI accelerated parts of the work, but I remain responsible for understanding and defending the implementation and its trade-offs.
